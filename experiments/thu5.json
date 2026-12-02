@@ -1,0 +1,10 @@
+{
+  "note": "Kết hợp lặp ảnh thật (real=3) với 200 synth, giữ augmentation đơn giản từ thu3, thêm mosaic 0.5, tăng imgsz 640 và 800 iterations để phát hiện vật nhỏ tốt hơn.",
+  "real": 3,
+  "synth": {"count": 200},
+  "augment": {"fliplr": 0.5, "hsv_h": 0.015, "hsv_s": 0.4, "hsv_v": 0.4, "scale": 0.2, "mosaic": 0.5},
+  "offline": {},
+  "iterations": 800,
+  "imgsz": 640,
+  "freeze": 10
+}

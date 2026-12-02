@@ -1,0 +1,10 @@
+{
+  "note": "Từ thu1 (200 synth), bật thêm augmentation đơn giản lúc train (lật ngang và biến đổi màu HSV, thu phóng nhẹ) để tăng đa dạng góc nhìn và ánh sáng.",
+  "real": 1,
+  "synth": {"count": 200},
+  "augment": {"fliplr": 0.5, "hsv_h": 0.015, "hsv_s": 0.4, "hsv_v": 0.4, "scale": 0.2},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

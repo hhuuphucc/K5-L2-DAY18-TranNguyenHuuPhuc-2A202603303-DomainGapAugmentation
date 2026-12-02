@@ -1,0 +1,79 @@
+{
+  "name": "thu2",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Giảm lượng ảnh mô phỏng từ 200 xuống 100 để tránh ảnh thật bị loãng trong mỗi epoch.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {},
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 201,
+  "labels": "476f336abf4f",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 32,
+        "tp": 10,
+        "fp": 6,
+        "ap50": 45.4,
+        "recall": 31.2,
+        "precision": 62.5
+      },
+      "car": {
+        "support": 107,
+        "tp": 62,
+        "fp": 18,
+        "ap50": 68.9,
+        "recall": 57.9,
+        "precision": 77.5
+      },
+      "all": {
+        "support": 139,
+        "tp": 72,
+        "fp": 24,
+        "ap50": 57.2,
+        "recall": 51.8,
+        "precision": 75.0
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 0,
+        "ap50": 99.9,
+        "recall": 96.2,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 97.9,
+        "precision": 100.0
+      }
+    }
+  }
+}
